@@ -1,0 +1,12 @@
+#puzzle{position:relative;width:min(100%,360px,38dvh);aspect-ratio:4/5;flex-shrink:0;background:#fff8;border-radius:6px;box-shadow:0 8px 24px #e63e6d33}
+.ghostpic{position:absolute;inset:0;width:100%;height:100%;opacity:.2}
+.piece{touch-action:none;cursor:grab;filter:drop-shadow(0 3px 3px #5b1f3566)}
+#tray{display:flex;justify-content:center;gap:4px;width:100%;max-width:380px;min-height:100px;flex-shrink:0;background:#fff;border-radius:20px;padding:6px}
+#tray .piece{width:24%;aspect-ratio:1}
+.piece.drag{position:fixed;z-index:30}
+.piece.set{position:absolute;width:37.5%;pointer-events:none;filter:none}
+#puzzle.done{box-shadow:0 0 40px var(--pink)}
+section:has(#puzzle) .stickers{display:none}
+.shot canvas{touch-action:none;cursor:crosshair}
+#sky{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+#finale,#replay{position:relative}#finale{margin-top:22dvh}
